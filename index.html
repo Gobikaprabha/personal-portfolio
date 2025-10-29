@@ -1,0 +1,130 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gobika Prabha — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name — web developer, designer, problem solver.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">YN</div>
+        <div>
+          <h1>Gobika Prabha</h1>
+          <div class="muted">Web Developer • UI Enthusiast • Problem Solver</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="btn" title="Toggle dark/light">Toggle</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h2>Hi — I'm <span style="color:var(--accent)">Gobika Prabha</span></h2>
+          <p>I'm a front-end focused web developer building accessible, responsive, and delightful experiences on the web.</p>
+          <div class="row" style="margin-bottom:14px">
+            <span class="chip">Available for freelance</span>
+            <span class="chip">Open to work</span>
+          </div>
+          <div class="row socials">
+            <a class="cta-link" href="#projects">My Work →</a>
+            <a class="cta-link" href="mailto:youremail@example.com">Contact</a>
+          </div>
+        </div>
+        <aside class="profile" aria-hidden="true">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#6ee7b7"/>
+                <stop offset="1" stop-color="#60a5fa"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="6" width="108" height="108" rx="12" fill="url(#g1)" opacity="0.08"/>
+            <g transform="translate(20,22)">
+              <circle cx="40" cy="26" r="18" fill="#0b1220" stroke="rgba(255,255,255,0.06)"/>
+              <rect x="6" y="64" width="68" height="14" rx="6" fill="#0b1220" stroke="rgba(255,255,255,0.06)"/>
+            </g>
+          </svg>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="hero-card">
+          <h3>About me</h3>
+          <p class="muted">I design and build digital products with an emphasis on clarity, performance, and accessibility.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h3>Projects</h3>
+        <div class="grid projects">
+          <article class="card" data-project='{"title":"Project Alpha","desc":"A SPA built with vanilla JS for note-taking.","tech":"HTML, CSS, JS"}'>
+            <h4>Project Alpha</h4>
+            <p class="muted">A single-page app that demonstrates smooth UI interactions.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">Vanilla JS</span></div>
+            <div style="margin-top:12px"><button class="btn openProject">Preview</button></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">React</div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Contact</h3>
+        <div class="hero-card" style="display:grid;grid-template-columns:1fr 320px;gap:16px;align-items:start">
+          <div>
+            <p class="muted">Want to work together? Send a message.</p>
+            <form id="contactForm">
+              <input id="name" placeholder="Gobika Prbha" required>
+              <input id="email" type="email" placeholder="you@example.com" required>
+              <textarea id="message" placeholder="Say hi!" required></textarea>
+              <div class="row"><button type="submit" class="btn">Send Message</button><div id="formStatus" class="muted"> </div></div>
+            </form>
+          </div>
+          <aside class="card muted">
+            <h4>Other ways</h4>
+            <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+            <p>GitHub: <a href="#">github.com/yourname</a></p>
+            <p>LinkedIn: <a href="#">linkedin.com/in/yourname</a></p>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Gobika Prabha — Built with HTML, CSS & JS
+    </footer>
+  </div>
+
+  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModal" class="btn" style="float:right">Close</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+/* style.css and script.js will be created separately */
